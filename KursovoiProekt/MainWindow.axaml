@@ -1,0 +1,45 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1920" d:DesignHeight="1080"
+        x:Class="KursovoiProekt.MainWindow"
+        Title="KursovoiProekt">
+        <StackPanel>
+          <Canvas x:Name="FirstPage">
+        <TextBlock Text="IvanZolo Concert"
+        FontSize="150"
+        Foreground="Pink"
+        FontWeight="Bold"
+        FontStyle="Italic"
+        Canvas.Top="100"
+        Canvas.Left="50"/>
+
+        <TextBlock Text="Buy a Ticket"
+        FontSize="75"
+        Foreground="LightBlue"
+        FontWeight="Bold"
+        Canvas.Top="340"
+        Canvas.Left="500"/>
+
+        <Button x:Name="To_Form"
+        Click="To_Form_Click"
+        Content="Click Here"
+        Background="LightGoldenrodYellow"
+        FontSize="90"
+        Foreground="Crimson"
+        FontWeight="Bold"
+        Canvas.Left="500"
+        Canvas.Top="500"/>
+          </Canvas>
+
+          <Grid x:Name="ChoosePlacePage"
+          RowDefinitions="*,*,*,*,*,*,*,*,*,*"
+          ColumnDefinitions="*,*,*,*,*,*,*,*,*,*">
+           <Border Background="Blue" 
+           Grid.Column="0"/>
+          </Grid>
+        </StackPanel>
+
+
+</Window>
